@@ -24,7 +24,7 @@ public class CurrencyService {
 
     // Validerar att valutakoden stöds (om inte kastas UnsupportedCurrencyException)
     private static final Set<String> SUPPORTED_CURRENCIES = Set.of(
-            "SEK", "USD", "EUR", "DKK", "THB", "GBP", "PLN", "NOK"
+            "SEK", "USD", "EUR", "DKK", "THB", "GBP", "PLN", "NOK", "JPY"
     );
 
     // Frankfurter API uppdateras en gång per dag, så det vore slöseri att anropa det varje gång.
